@@ -6,7 +6,7 @@ O projeto foi criado para compor meu portfólio como desenvolvedora front-end, d
 
 ## Preview
 ![Preview do projeto](assets/img/preview.png)
--- ou -- [Ver projeto ao vivo](https://seulink.github.io/nome-do-projeto)
+-- ou -- [Ver projeto ao vivo](https://dudamilannnn.github.io/site-odonto-2026/)
 
 ## Tecnologias utilizadas
 - HTML5
